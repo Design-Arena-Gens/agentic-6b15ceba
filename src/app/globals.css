@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: 15 15 15;
+  --background: 250 250 250;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+.container {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md bg-black px-4 py-2 text-white hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-black disabled:opacity-50;
+}
+
+.card {
+  @apply rounded-lg border bg-white shadow-sm;
+}
